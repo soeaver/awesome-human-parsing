@@ -87,6 +87,7 @@ The existing human parsing can be categorized into three sub-tasks: single human
 | 2023 | HPSP   |    TMM      | [End-to-end instance-level human parsing by segmenting persons](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10078373)|-- |
 | 2023 | ReSParser|  TMM      | [Resparser: Fully convolutional multiple human parsing with representative sets](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10138431)|-- |
 | 2023 | CID    |    TPAMI    | [Contextual instance decoupling for instance-level human analysis](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10040902)|-- |
+| 2026 | Spectrum|    AAAI     | [Learning 3D Texture-Aware Representations for Parsing Diverse Human Clothing and Body Parts](https://arxiv.org/abs/2508.06032)|[Project](https://s-pectrum.github.io/) |
 
 ### 3.3 Video Human Parsing Models
 
